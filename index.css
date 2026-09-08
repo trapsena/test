@@ -1,0 +1,29 @@
+.body{
+    background-image: url(Site-background-dark.webp);
+    background-color: #171717;
+
+}
+.p, .h1{
+    color: white;
+}
+.title{
+    text-align:center;
+}
+.angelacrow{
+    align-self: center;
+}
+.angelacrow:hover{
+    cursor:pointer;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    border-style: solid;
+    border-color: #ac7441;
+    background-color: #171717;
+    color: white;
+    
+    
+}
+
+
